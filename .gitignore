@@ -6,3 +6,7 @@ fish/fish_variables
 fish/completions/docker.fish
 fish/completions/kubectl.fish
 fish/completions/orbctl.fish
+
+# secrets
+fish/fish_secrets
+fish/fish_variables*
